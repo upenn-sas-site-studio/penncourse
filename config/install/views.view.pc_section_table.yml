@@ -1180,6 +1180,7 @@ display:
       header: {  }
       footer: {  }
       empty: {  }
+      css_class: view-pc-section-table
       relationships: {  }
       arguments:
         field_pc_term_value:
